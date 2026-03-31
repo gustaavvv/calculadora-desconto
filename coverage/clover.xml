@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1774915515817" clover="3.2.0">
+  <project timestamp="1774915515817" name="All files">
+    <metrics statements="11" coveredstatements="11" conditionals="11" coveredconditionals="11" methods="1" coveredmethods="1" elements="23" coveredelements="23" complexity="0" loc="11" ncloc="11" packages="1" files="1" classes="1"/>
+    <file name="calculadora.js" path="C:\Users\Luís\Desktop\calculadora-desconto\calculadora.js">
+      <metrics statements="11" coveredstatements="11" conditionals="11" coveredconditionals="11" methods="1" coveredmethods="1"/>
+      <line num="2" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="3" count="1" type="stmt"/>
+      <line num="6" count="4" type="stmt"/>
+      <line num="8" count="4" type="cond" truecount="4" falsecount="0"/>
+      <line num="9" count="2" type="stmt"/>
+      <line num="10" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="11" count="1" type="stmt"/>
+      <line num="14" count="4" type="cond" truecount="2" falsecount="0"/>
+      <line num="15" count="1" type="stmt"/>
+      <line num="18" count="4" type="stmt"/>
+      <line num="21" count="1" type="stmt"/>
+    </file>
+  </project>
+</coverage>
